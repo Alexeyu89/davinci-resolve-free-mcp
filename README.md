@@ -1,5 +1,7 @@
 # davinci-resolve-free-mcp
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/alexeyu89-davinci-resolve-free-mcp-xncytm?v=7b0556da7e20b1be7e3c972932e9b626)](https://m8ven.ai/mcp/alexeyu89/davinci-resolve-free-mcp-xncytm?s=readme)
+
 **MCP-сервер + HTTP JSON API + CLI для бесплатного DaVinci Resolve (не Studio, Windows).**
 118 инструментов для проектов, медиапула, монтажа, цвета, рендера и галереи — через встроенную
 Lua-Консоль Resolve. Окно Консоли полностью невидимо, а во время работы инструментов **не
